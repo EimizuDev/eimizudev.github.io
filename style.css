@@ -578,48 +578,39 @@ footer {
 
 
 .footer-top li:nth-child(1):hover {
-  border-color: #3d99f5;
+  border-color: #413e3e;
   transform: scale(1.1) rotate(10deg);
 }
 
 .footer-top li:nth-child(1):hover path {
-  color: #3d99f5;
+  color: #413e3e;
 }
 
 .footer-top li:nth-child(2):hover {
-  border-color: #696969;
+  border-color: #6364FF;
   transform: scale(1.1) rotate(10deg);
 }
 
 .footer-top li:nth-child(2):hover path {
-  color: #696969;
+  color: #6364FF;
 }
 
 .footer-top li:nth-child(3):hover {
-  border-color: #6261fb;
+  border-color: #febe05;
   transform: scale(1.1) rotate(10deg);
 }
 
 .footer-top li:nth-child(3):hover path {
-  color: #6261fb;
+  color: #febe05;
 }
 
 .footer-top li:nth-child(4):hover {
-  border-color: #22c062;
+  border-color: #FF0000;
   transform: scale(1.1) rotate(10deg);
 }
 
 .footer-top li:nth-child(4):hover path {
-  color: #22c062;
-}
-
-.footer-top li:nth-child(5):hover {
-  border-color: #cc0029;
-  transform: scale(1.1) rotate(10deg);
-}
-
-.footer-top li:nth-child(5):hover path {
-  color: #cc0029;
+  color: #FF0000;
 }
 
 
