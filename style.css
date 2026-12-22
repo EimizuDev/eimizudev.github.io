@@ -590,12 +590,12 @@ footer {
 }
 
 .footer-top li:nth-child(2):hover {
-  border-color: #6364FF;
+  border-color: #1185FE;
   transform: scale(1.1) rotate(10deg);
 }
 
 .footer-top li:nth-child(2):hover path {
-  color: #6364FF;
+  color: #1185FE;
 }
 
 .footer-top li:nth-child(3):hover {
@@ -614,6 +614,15 @@ footer {
 
 .footer-top li:nth-child(4):hover path {
   color: #FF0000;
+}
+
+.footer-top li:nth-child(5):hover {
+  border-color: #FF6433;
+  transform: scale(1.1) rotate(10deg);
+}
+
+.footer-top li:nth-child(5):hover path {
+  color: #FF6433;
 }
 
 
